@@ -48,5 +48,5 @@ Allow or deny NSFW commands in the channel.
 
 * `}settings welcome check`
 * `}settings events check`
-* }settings nsfw check`
+* `}settings nsfw check`
 * `}settings ignored <server|@user|#channel>`
