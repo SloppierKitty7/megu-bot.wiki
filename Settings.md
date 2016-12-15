@@ -6,9 +6,9 @@ Channel: Either DM or #channel.
 Message: The messsage to post.
 
 You can add the following placeholders to the message:
-* ${SERVER} The name of the server.
-* ${USER} The name of the user.
-* ${MENTION} Mention the user.
+* `${SERVER}` The name of the server.
+* `${USER}` The name of the user.
+* `${MENTION}` Mention the user.
 
 To disable welcome messages do `}settings welcome disable`.
 
@@ -19,12 +19,12 @@ Channel: The #channel to post events in.
 Events: The events to subscribe (+event) or unsubscribe (-event) from.
 
 These are the avaliable events:
-* memberjoined A user joins the server.
-* memberleft A user left the server.
-* userbanned A user was banned.
-* userunbanned A user was unbanned.
-* namechanged A user changed their name.
-* nicknamechanged A user changed their nickname.
+* `memberjoined` A user joins the server.
+* `memberleft` A user left the server.
+* `userbanned` A user was banned.
+* `userunbanned` A user was unbanned.
+* `namechanged` A user changed their name.
+* `nicknamechanged` A user changed their nickname.
 
 # Command Ignoring
 
@@ -46,7 +46,7 @@ Allow or deny NSFW commands in the channel.
 
 #Checking settings
 
-* }settings welcome check
-* }settings events check
-* }settings nsfw check
-* }settings ignored <server|@user|#channel>
+* `}settings welcome check`
+* `}settings events check`
+* }settings nsfw check`
+* `}settings ignored <server|@user|#channel>`
